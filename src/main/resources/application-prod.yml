@@ -1,0 +1,29 @@
+spring.config.activate.on-profile: prod
+spring.datasource.url: "jdbc:postgresql://localhost:5432/coupon_service_db"
+spring.datasource.username: "coupon_service_user"
+spring.datasource.password: "Fk5qZJ5AZEoHCjAdEEaR"
+spring.datasource.driver-class-name: org.postgresql.Driver
+
+spring.jpa.hibernate.ddl-auto: "update"
+spring.jpa.show-sql: true
+spring.jpa.properties.hibernate.dialect: "org.hibernate.dialect.PostgreSQLDialect"
+
+spring.flyway.enabled: true
+spring.flyway.locations: classpath:db/migration
+spring.flyway.validate-on-migrate: true
+spring.flyway.schemas: public
+spring.flyway.default-schema: public
+
+spring.jackson.default-property-inclusion: non_null
+
+servers.url: https://api.purenothi.ng
+server.port: 8080
+
+logging.level.root: INFO
+logging.level.com.example.coupon: INFO
+
+management.endpoints.web.exposure.include: health,info
+management.endpoint.health.show-details: never
+#springdoc.swagger-ui.url: https://api.purenothi.ng/v1/index.html
+geolocation.api: "https://api.country.is/"
+server.forward-headers-strategy: native
